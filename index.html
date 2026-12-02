@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pruebas DIT - HTML/CSS</title>
+    <link rel="stylesheet" href="/estilo.css"
+</head>
+<body>
+
+    <!-- TEST 1: Header + Nav integrados -->
+    <header>
+        <h1>🧪 Pruebas DIT</h1>
+        <span class="status pass">PASS</span>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#layout">Layout</a></li>
+            <li><a href="#form">Formulario</a></li>
+            <li><a href="#components">Componentes</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Resumen de pruebas -->
+        <div class="test-card">
+            <h3>TEST 01: Integración Header + Nav</h3>
+            <p>Verificar que el header y la navegación se renderizan correctamente.</p>
+            <span class="status pass">PASS</span>
+        </div>
+
+        <div class="test-card">
+            <h3>TEST 02: Flexbox Layout</h3>
+            <p>Verificar distribución de elementos con flexbox.</p>
+            <span class="status pass">PASS</span>
+            <div class="flex-test" id="layout">
+                <div class="box">Box 1</div>
+                <div class="box">Box 2</div>
+                <div class="box">Box 3</div>
+            </div>
+        </div>
+
+        <div class="test-card">
+            <h3>TEST 03: CSS Grid</h3>
+            <p>Verificar grilla de 3 columnas.</p>
+            <span class="status pass">PASS</span>
+            <div class="grid-test">
+                <div class="box">A</div>
+                <div class="box">B</div>
+                <div class="box">C</div>
+                <div class="box">D</div>
+                <div class="box">E</div>
+                <div class="box">F</div>
+            </div>
+        </div>
+
+        <div class="test-card" id="form">
+            <h3>TEST 04: Formulario interactivo</h3>
+            <p>Verificar estilos de foco y validación visual.</p>
+            <span class="status pass">PASS</span>
+            <div class="form-test">
+                <input type="text" placeholder="Nombre...">
+                <input type="email" placeholder="Email...">
+                <select>
+                    <option>Selecciona opción</option>
+                    <option>Opción A</option>
+                    <option>Opción B</option>
+                </select>
+                <button type="button">Enviar</button>
+            </div>
+        </div>
+
+        <div class="test-card fail" id="components">
+            <h3>TEST 05: Componente con error intencional</h3>
+            <p>Este elemento simula un fallo de integración (border-left rojo).</p>
+            <span class="status fail">FAIL</span>
+        </div>
+    </main>
+
+    <footer>
+        <p>DIT - Developer Integration Testing | Pruebas de integración de componentes</p>
+    </footer>
+
+</body>
+</html>   

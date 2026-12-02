@@ -1,0 +1,170 @@
+
+        /* ====== RESET ====== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        /* ====== HEADER ====== */
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.4rem;
+        }
+
+        /* ====== NAV ====== */
+        nav {
+            background: #34495e;
+            padding: 0.5rem 2rem;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: #1abc9c;
+        }
+
+        /* ====== CONTENIDO ====== */
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .test-card {
+            background: #fff;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid #1abc9c;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .test-card.fail {
+            border-left-color: #e74c3c;
+        }
+
+        .test-card h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .test-card p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+
+        .status.pass {
+            background: #d4efdf;
+            color: #27ae60;
+        }
+
+        .status.fail {
+            background: #fadbd8;
+            color: #e74c3c;
+        }
+
+        /* ====== FORMULARIO DE PRUEBA ====== */
+        .form-test {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .form-test input,
+        .form-test select {
+            padding: 0.6rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        .form-test input:focus {
+            outline: none;
+            border-color: #1abc9c;
+            box-shadow: 0 0 0 3px rgba(26,188,156,0.2);
+        }
+
+        .form-test button {
+            padding: 0.6rem 1.2rem;
+            background: #2c3e50;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .form-test button:hover {
+            background: #1abc9c;
+        }
+
+        /* ====== FOOTER ====== */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #2c3e50;
+            color: #ecf0f1;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+        }
+
+        /* ====== PRUEBAS VISUALES ====== */
+        .flex-test {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .flex-test .box {
+            flex: 1;
+            padding: 1rem;
+            background: #ecf0f1;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .grid-test {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+
+        .grid-test .box {
+            padding: 1rem;
+            background: #dfe6e9;
+            border-radius: 4px;
+            text-align: center;
+        }
